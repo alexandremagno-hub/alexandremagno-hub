@@ -2,11 +2,18 @@
 
 <p align="center"><strong>Full Stack and Data Developer</strong></p>
 
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/empty.svg" />
+  <img align="right" src="assets/query-to-dashboard.svg" alt="Animation: a SQL query filters null values and groups data points into a bar chart" />
+</picture>
+
 I work with data from the database to the dashboard: pipelines, SQL queries, APIs and interfaces. I'm currently a software development intern at NTGD/SEAD-PI, working on systems for the state government of Piauí, Brazil, and a Computer Science student at Estácio.
 
 I'm open to opportunities in Data Engineering, Backend and Data Science.
 
 **[Portfolio](https://alexandremagno.vercel.app/)**
+
+<br clear="right" />
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python" />&nbsp;
